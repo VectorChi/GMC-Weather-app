@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <h1 class="app-title">Weather App</h1>
+
+      <div class="search-container">
+        <input
+          type="text"
+          id="city-input"
+          class="city-input"
+          placeholder="Enter city name..."
+          autocomplete="off"
+        />
+        <button id="search-btn" class="search-btn">Search</button>
+      </div>
+
+      <div id="error-message" class="error-message hidden">
+        City not found. Please try again.
+      </div>
+
+      <div id="weather-card" class="weather-card hidden">
+        <div class="location">
+          <h2 id="city-name"></h2>
+          <p id="country"></p>
+        </div>
+
+        <div class="weather-main">
+          <img id="weather-icon" class="weather-icon" src="" alt="Weather icon" />
+          <div class="temperature-container">
+            <span id="temperature" class="temperature"></span>
+            <div class="unit-toggle">
+              <button id="celsius-btn" class="unit-btn active">°C</button>
+              <span>|</span>
+              <button id="fahrenheit-btn" class="unit-btn">°F</button>
+            </div>
+          </div>
+        </div>
+
+        <p id="weather-description" class="weather-description"></p>
+
+        <div class="weather-details">
+          <div class="detail-item">
+            <span class="detail-label">Humidity</span>
+            <span id="humidity" class="detail-value"></span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Wind Speed</span>
+            <span id="wind-speed" class="detail-value"></span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Feels Like</span>
+            <span id="feels-like" class="detail-value"></span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Visibility</span>
+            <span id="visibility" class="detail-value"></span>
+          </div>
+        </div>
+      </div>
+
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Fetching weather data...</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
